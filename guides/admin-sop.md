@@ -27,6 +27,21 @@ Each section below is self-contained — you can jump to any section without rea
 
 ---
 
+## Route Coverage (Validated on Staging)
+
+The following admin routes were validated on 2026-04-23 and are currently served in staging:
+
+- `/` (Dashboard)
+- `/enrollment`
+- `/users`
+- `/notices`
+- `/events`
+- `/forms`
+- `/groups`
+- `/analytics`
+- `/emergency`
+- `/setup`
+
 ## Dashboard
 
 The Dashboard is your home base after logging in. It provides a snapshot of your school's activity.
