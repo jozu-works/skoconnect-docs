@@ -60,7 +60,7 @@ done
 
 echo ""
 echo "Converting supplementary documents..."
-for file in "$DOCS_DIR"/faq.md "$DOCS_DIR"/onboarding-checklist.md; do
+for file in "$DOCS_DIR"/faq.md; do
   [ -f "$file" ] && convert_file "$file"
 done
 
