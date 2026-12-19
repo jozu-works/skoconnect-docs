@@ -11,7 +11,9 @@ Table of Contents
 - pdf/           (PDF generation scripts and outputs)
 - site/          (static HTML site for documentation)
 - FAQ (faq.md)
-- onboarding-checklist.md
+- Internal ops/bizdev docs (bizdev, outreach, operations, beta-welcome-kit, quality-gates,
+  onboarding checklist, parity snapshots) have moved to the private
+  jozu-works/skoconnect-internal-docs repository.
 
 Notes
 - This repository is a generic SkoConnect documentation pack intended for onboarding and reference. It does not include school-specific branding.
